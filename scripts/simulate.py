@@ -37,7 +37,7 @@ from compa.settings import load_profile  # noqa: E402
 from compa.speak import Speaker  # noqa: E402
 
 LEARNER_VOICES = {"es": "Eddy (Spanish (Mexico))", "de": "Eddy (German (Germany))", "fr": "Eddy (French (France))", "ca": "Montse",
-                  "en": "Eddy (English (US))"}
+                  "en": "Eddy (English (US))", "it": "Eddy (Italian (Italy))"}
 NATIVE_VOICES = {"English": "Samantha", "Spanish": "Paulina"}
 PAUSE_TURN, BARGE_IN_TURN = 2, 4
 MID_THOUGHT_PAUSE_SECONDS = 0.7

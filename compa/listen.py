@@ -33,6 +33,7 @@ UNFINISHED_ENDINGS = {
     "fr": "euh ben bah alors et ou mais parce que de du des le la les un une avec pour dans en à au mon ton son très",
     "en": "uh um er like so and or but because that the a an of to in on with for my your his her very is",
     "ca": "eh em doncs o sigui que de del el la els les un una uns unes i o però perquè com en amb per a al meu teu seu molt més és",
+    "it": "eh ehm em cioè allora insomma che di del dello della dei degli delle il lo la i gli le un uno una e o ma però perché come in nel nella con per da dal dalla a al alla mio mia tuo tua suo sua più",
 }
 PARTIAL_EVERY = 1.0
 MIN_SPEECH = 0.25
@@ -60,6 +61,9 @@ HALLUCINATIONS = [
     "sous-titres réalisés par la communauté d'amara.org",
     "sous-titrage st' 501",
     "merci d'avoir regardé",
+    "sottotitoli creati dalla comunità amara.org",
+    "sottotitoli e revisione a cura di qtss",
+    "grazie per la visione",
     "thanks for watching",
     "thank you for watching",
 ]

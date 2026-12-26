@@ -52,6 +52,15 @@
       "voice": "kokoro:ff_siwis",
       "news_from": "France",
       "whisper_prompt": "Euh... ben... alors, je sais pas, euh."
+    },
+    "italian": {
+      "language": "it",
+      "language_name": "Italian",
+      "variety": "Standard Italian",
+      "level": "A1",
+      "voice": "kokoro:if_sara",
+      "news_from": "Italy",
+      "whisper_prompt": "Ehm, cioè... allora, insomma, boh, non so."
     }
   }
 }

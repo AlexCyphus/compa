@@ -6,7 +6,7 @@
 
 🇪🇸 Spanish · 🇫🇷 French · 🇩🇪 German · 🇮🇹 Italian · 🇧🇷 Portuguese · 🇳🇱 Dutch · 🇵🇱 Polish · 🇷🇺 Russian · 🇺🇦 Ukrainian · 🇸🇪 Swedish · 🇳🇴 Norwegian · 🇩🇰 Danish · 🇹🇷 Turkish · 🇬🇷 Greek · 🇯🇵 Japanese · 🇰🇷 Korean · 🇨🇳 Mandarin · 🇮🇩 Indonesian · 🇻🇳 Vietnamese · 🇮🇳 Hindi · Catalan · 🇺🇸 English
 
-Spanish, German, French, Catalan and English (for Spanish speakers) come with a profile in `settings.json`. For the others, add one (see [Settings](#settings)).
+Spanish, German, French, Italian, Catalan and English (for Spanish speakers) come with a profile in `settings.json`. For the others, add one (see [Settings](#settings)).
 
 A voice-call language partner that runs on your Mac. You talk, and Compa talks back like a curious friend. It brings up the day's news, shares opinions, asks follow-up questions and keeps the conversation going. Corrections and English words appear in the terminal while you talk, and a report card follows when you hang up.
 

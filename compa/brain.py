@@ -27,7 +27,7 @@ from compa.settings import Profile
 from compa.topics import WORDS_SHOWN_TO_COMPA
 
 HISTORY_TURNS_IN_PROMPT = 30
-INTERRUPTED_MARKER = {"es": "interrumpido", "de": "unterbrochen", "fr": "interrompu", "ca": "interromput"}
+INTERRUPTED_MARKER = {"es": "interrumpido", "de": "unterbrochen", "fr": "interrompu", "ca": "interromput", "it": "interrotto"}
 
 
 def _lean_options(model: str, system_prompt: str, **overrides) -> ClaudeAgentOptions:
@@ -450,7 +450,7 @@ exclamations or praise ("¡Qué chévere!", "¡Uy!", "Jaja", "Tienes razón"); j
 How you talk:
 - Your words are spoken aloud by text-to-speech: 1-3 short sentences per turn, under 40 words in total. \
 No lists, markdown, emoji, stage directions or text in brackets.
-- You are friends: always use the informal "you" with {profile.learner_name} (tú in Spanish, du in German, tu in French and Catalan), never the formal one.
+- You are friends: always use the informal "you" with {profile.learner_name} (tú in Spanish, du in German, tu in French, Catalan and Italian), never the formal one.
 - It is a two-way chat, not an interview: share your own opinions, little anecdotes and surprising facts \
 ("¿supiste que…?"-style; only facts you are sure are true), then almost always end with one question.
 - Follow up on what {profile.learner_name} actually said with specific, curious questions.

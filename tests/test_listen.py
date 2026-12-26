@@ -143,6 +143,14 @@ def test_pause_after_an_article_or_filler_waits_longest():
     assert listener.silence_needed_after("Creo que, eh") == HESITATION_SILENCE
 
 
+def test_italian_pause_after_an_article_or_filler_waits_longest():
+    listener = Listener(InjectedSource(realtime=False), language="it", end_silence=1.0)
+
+    assert listener.silence_needed_after("Ieri ho comprato una") == HESITATION_SILENCE
+    assert listener.silence_needed_after("Penso che, ehm") == HESITATION_SILENCE
+    assert listener.silence_needed_after("Ieri ho comprato una bicicletta.") == 1.0
+
+
 def test_pause_after_trailing_off_waits_a_little_longer():
     listener = Listener(InjectedSource(realtime=False), language="es")
 
